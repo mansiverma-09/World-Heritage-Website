@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  Project: World Heritage Sites Explorer
+  File: heritage.xml
+  Description: Structured XML database of UNESCO World Heritage Sites
+-->
+<heritageSites>
+    <site>
+        <id>1</id>
+        <name>Taj Mahal</name>
+        <country>India</country>
+        <category>Cultural</category>
+        <year>1983</year>
+        <significance>An immense mausoleum of white marble, built in Agra between 1631 and 1648 by the Mughal emperor Shah Jahan in memory of his favourite wife, Mumtaz Mahal. It is universally admired as a masterpiece of Muslim art in India.</significance>
+        <image>images/tajmahal.jpg</image>
+    </site>
+
+    <site>
+        <id>2</id>
+        <name>Great Wall of China</name>
+        <country>China</country>
+        <category>Cultural</category>
+        <year>1987</year>
+        <significance>Continuously built from the 3rd century BC to the 17th century AD across northern China to defend imperial borders. Stretching thousands of kilometers, it is one of the greatest military architectural feats in human history.</significance>
+        <image>images/greatwall.jpg</image>
+    </site>
+
+    <site>
+        <id>3</id>
+        <name>Pyramids of Giza</name>
+        <country>Egypt</country>
+        <category>Cultural</category>
+        <year>1979</year>
+        <significance>The ancient necropolis containing the Great Pyramid of Khufu, Khafre, Menkaure, and the Great Sphinx. Standing for over 4,500 years, the Great Pyramid is the sole surviving Wonder of the Ancient World.</significance>
+        <image>images/pyramids.jpg</image>
+    </site>
+
+    <site>
+        <id>4</id>
+        <name>Machu Picchu</name>
+        <country>Peru</country>
+        <category>Mixed</category>
+        <year>1983</year>
+        <significance>Perched high in the Andes Mountains 2,430 meters above sea level, this 15th-century Inca sanctuary combines breathtaking monumental stone engineering with outstanding biological diversity in the cloud forests.</significance>
+        <image>images/machupicchu.jpg</image>
+    </site>
+
+    <site>
+        <id>5</id>
+        <name>Colosseum</name>
+        <country>Italy</country>
+        <category>Cultural</category>
+        <year>1980</year>
+        <significance>Constructed of travertine limestone and concrete under the Flavian emperors in 70-80 AD, this monumental oval amphitheatre could hold over 50,000 spectators and symbolizes the architectural prowess of the Roman Empire.</significance>
+        <image>images/colosseum.jpg</image>
+    </site>
+
+    <site>
+        <id>6</id>
+        <name>Galapagos Islands</name>
+        <country>Ecuador</country>
+        <category>Natural</category>
+        <year>1978</year>
+        <significance>A volcanic archipelago in the Pacific Ocean whose unusual animal life inspired Charles Darwin's theory of evolution by natural selection following his historic visit in 1835.</significance>
+        <image>images/galapagos.jpg</image>
+    </site>
+</heritageSites>

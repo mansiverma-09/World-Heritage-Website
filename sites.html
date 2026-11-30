@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Heritage Sites Explorer - Heritage Sites Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>World Heritage Sites Explorer</h1>
+    <p>Discover and Protect the Wonders of Our Planet</p>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sites.html" class="active">Heritage Sites</a>
+    <a href="categories.html">Categories</a>
+    <a href="history.html">Historical Significance</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact / Feedback</a>
+    <button type="button" class="theme-btn" id="themeToggleBtn">🌙 Dark Mode</button>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section>
+      <h2 class="section-title">UNESCO World Heritage Sites Directory</h2>
+      <p class="section-desc">Search by site name or filter by category to explore world famous cultural, natural, and mixed landmarks.</p>
+
+      <!-- Live Search & Category Filter Bar -->
+      <div class="filter-bar">
+        <label for="siteSearchInput" class="sr-only" style="display:none;">Search Site:</label>
+        <input type="text" id="siteSearchInput" placeholder="🔍 Search site by name (e.g. Taj, Colosseum)...">
+
+        <label for="categoryFilterSelect" class="sr-only" style="display:none;">Category:</label>
+        <select id="categoryFilterSelect">
+          <option value="All">All Categories</option>
+          <option value="Cultural">Cultural Heritage</option>
+          <option value="Natural">Natural Heritage</option>
+          <option value="Mixed">Mixed Heritage</option>
+        </select>
+      </div>
+
+      <div style="text-align: center; margin-bottom: 20px;">
+        <span id="resultCountText" style="font-weight: bold; color: var(--light-text);">Showing 11 Heritage Sites</span>
+      </div>
+
+      <!-- 11 UNESCO Heritage Site Cards -->
+      <div class="cards-container" id="sitesCardsList">
+
+        <!-- 1. Taj Mahal -->
+        <article class="site-card" data-name="Taj Mahal" data-category="Cultural">
+          <img src="images/tajmahal.jpg" alt="Taj Mahal in Agra, India">
+          <div class="site-card-body">
+            <h3>Taj Mahal</h3>
+            <span class="site-location">📍 Agra, India</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>An immense mausoleum of white marble, built between 1631 and 1648 by the Mughal emperor Shah Jahan in memory of his favorite wife, Mumtaz Mahal.</p>
+          </div>
+        </article>
+
+        <!-- 2. Great Wall of China -->
+        <article class="site-card" data-name="Great Wall of China" data-category="Cultural">
+          <img src="images/greatwall.jpg" alt="Great Wall of China">
+          <div class="site-card-body">
+            <h3>Great Wall of China</h3>
+            <span class="site-location">📍 Beijing, China</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>Constructed over two millennia, this monumental fortification was built to protect agricultural regions from raids by nomadic pastoralists.</p>
+          </div>
+        </article>
+
+        <!-- 3. Pyramids of Giza -->
+        <article class="site-card" data-name="Pyramids of Giza" data-category="Cultural">
+          <img src="images/pyramids.jpg" alt="Pyramids of Giza in Egypt">
+          <div class="site-card-body">
+            <h3>Pyramids of Giza</h3>
+            <span class="site-location">📍 Giza, Egypt</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>Ancient royal tombs constructed during Egypt's Fourth Dynasty. Standing for over 4,500 years, they represent human engineering triumph.</p>
+          </div>
+        </article>
+
+        <!-- 4. Machu Picchu -->
+        <article class="site-card" data-name="Machu Picchu" data-category="Mixed">
+          <img src="images/machupicchu.jpg" alt="Machu Picchu in Peru">
+          <div class="site-card-body">
+            <h3>Machu Picchu</h3>
+            <span class="site-location">📍 Cusco Region, Peru</span>
+            <span class="badge badge-mixed">Mixed Heritage</span>
+            <p>A 15th-century Inca citadel situated on a mountain ridge 2,430 metres above sea level, seamlessly blending human architecture and Andean nature.</p>
+          </div>
+        </article>
+
+        <!-- 5. Colosseum -->
+        <article class="site-card" data-name="Colosseum" data-category="Cultural">
+          <img src="images/colosseum.jpg" alt="Colosseum in Rome, Italy">
+          <div class="site-card-body">
+            <h3>Colosseum</h3>
+            <span class="site-location">📍 Rome, Italy</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>The largest amphitheater built in the Roman Empire, completed in 80 AD, hosting gladiatorial contests and theatrical performances.</p>
+          </div>
+        </article>
+
+        <!-- 6. Petra -->
+        <article class="site-card" data-name="Petra" data-category="Cultural">
+          <img src="images/petra.jpg" alt="The Treasury at Petra, Jordan">
+          <div class="site-card-body">
+            <h3>Petra</h3>
+            <span class="site-location">📍 Ma'an Governorate, Jordan</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>Famous rock-cut architecture carved directly into vibrant pink sandstone cliffs, established around the 4th century BC by Nabataean Arabs.</p>
+          </div>
+        </article>
+
+        <!-- 7. Stonehenge -->
+        <article class="site-card" data-name="Stonehenge" data-category="Cultural">
+          <img src="images/stonehenge.jpg" alt="Stonehenge megalithic circle in England">
+          <div class="site-card-body">
+            <h3>Stonehenge</h3>
+            <span class="site-location">📍 Wiltshire, United Kingdom</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>A prehistoric megalithic stone circle monument erected around 2500 BC, aligned precisely with the sunrise of the summer solstice.</p>
+          </div>
+        </article>
+
+        <!-- 8. Angkor Wat -->
+        <article class="site-card" data-name="Angkor Wat" data-category="Cultural">
+          <img src="images/angkorwat.jpg" alt="Angkor Wat temple in Cambodia">
+          <div class="site-card-body">
+            <h3>Angkor Wat</h3>
+            <span class="site-location">📍 Siem Reap, Cambodia</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>The largest religious monument in the world, built by King Suryavarman II in the 12th century as a temple dedicated to Vishnu.</p>
+          </div>
+        </article>
+
+        <!-- 9. Galapagos Islands -->
+        <article class="site-card" data-name="Galapagos Islands" data-category="Natural">
+          <img src="images/galapagos.jpg" alt="Wildlife and scenery in Galapagos Islands">
+          <div class="site-card-body">
+            <h3>Galapagos Islands</h3>
+            <span class="site-location">📍 Pacific Ocean, Ecuador</span>
+            <span class="badge badge-natural">Natural Heritage</span>
+            <p>A remote volcanic archipelago renowned for its distinct endemic wildlife that inspired Charles Darwin's groundbreaking theory of evolution.</p>
+          </div>
+        </article>
+
+        <!-- 10. Grand Canyon -->
+        <article class="site-card" data-name="Grand Canyon" data-category="Natural">
+          <img src="images/grandcanyon.jpg" alt="Grand Canyon in Arizona, USA">
+          <div class="site-card-body">
+            <h3>Grand Canyon</h3>
+            <span class="site-location">📍 Arizona, United States</span>
+            <span class="badge badge-natural">Natural Heritage</span>
+            <p>Carved by the Colorado River over millions of years, exposing nearly two billion years of Earth's geological history in layered rock walls.</p>
+          </div>
+        </article>
+
+        <!-- 11. Mount Huangshan -->
+        <article class="site-card" data-name="Mount Huangshan" data-category="Mixed">
+          <img src="images/huangshan.jpg" alt="Mount Huangshan in China">
+          <div class="site-card-body">
+            <h3>Mount Huangshan</h3>
+            <span class="site-location">📍 Anhui Province, China</span>
+            <span class="badge badge-mixed">Mixed Heritage</span>
+            <p>Celebrated for its scenery, twisted pine trees, and granite peaks, inspiring traditional Chinese landscape painting and classical poetry.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.</p>
+    <p>Designed with Semantic HTML5, CSS Flexbox &amp; Vanilla JavaScript.</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTopBtn" title="Back to Top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Heritage Sites Explorer - Home</title>
+  <!-- Link to External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Website Header -->
+  <header>
+    <h1>World Heritage Sites Explorer</h1>
+    <p>Discover and Protect the Wonders of Our Planet</p>
+  </header>
+
+  <!-- Navigation Menu Connecting All 6 Pages -->
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="sites.html">Heritage Sites</a>
+    <a href="categories.html">Categories</a>
+    <a href="history.html">Historical Significance</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact / Feedback</a>
+    <button type="button" class="theme-btn" id="themeToggleBtn">🌙 Dark Mode</button>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main>
+    <!-- Welcome Hero Section -->
+    <section class="hero-section">
+      <h2>Welcome to World Heritage Sites Explorer</h2>
+      <p>
+        Explore the most precious cultural, natural, and mixed treasures recognized by UNESCO. From the ancient pyramids of Egypt to the mist-covered peaks of Machu Picchu, take a virtual journey through the monuments that define human history.
+      </p>
+      <a href="sites.html" class="btn-primary">Explore All Heritage Sites &rarr;</a>
+    </section>
+
+    <!-- About UNESCO World Heritage Section -->
+    <section class="info-box">
+      <h3>What is a UNESCO World Heritage Site?</h3>
+      <p>
+        A World Heritage Site is a landmark or area with legal protection by an international convention administered by the United Nations Educational, Scientific and Cultural Organization (UNESCO). World Heritage Sites are designated by UNESCO for having cultural, historical, scientific or other form of significance.
+      </p>
+      <p>
+        The sites are judged to contain <strong>"cultural and natural heritage around the world considered to be of outstanding value to humanity."</strong>
+      </p>
+      <ul>
+        <li><strong>Cultural Heritage:</strong> Historical monuments, architectural works, archaeological sites, and historic towns.</li>
+        <li><strong>Natural Heritage:</strong> Outstanding physical, biological, and geological formations, and habitats of threatened animal species.</li>
+        <li><strong>Mixed Heritage:</strong> Rare sites that fulfill both cultural and natural criteria simultaneously.</li>
+      </ul>
+    </section>
+
+    <!-- Featured Heritage Sites Showcase -->
+    <section>
+      <h2 class="section-title">Featured World Heritage Sites</h2>
+      <p class="section-desc">Get a glimpse of some of the most visited and iconic UNESCO sites across the globe.</p>
+
+      <div class="cards-container">
+        <!-- Site 1: Taj Mahal -->
+        <article class="site-card">
+          <img src="images/tajmahal.jpg" alt="Taj Mahal in Agra, India">
+          <div class="site-card-body">
+            <h3>Taj Mahal</h3>
+            <span class="site-location">📍 Agra, India</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>
+              An iconic white marble mausoleum built between 1631 and 1648 by Emperor Shah Jahan in memory of his favorite wife, Mumtaz Mahal.
+            </p>
+          </div>
+        </article>
+
+        <!-- Site 2: Great Wall of China -->
+        <article class="site-card">
+          <img src="images/greatwall.jpg" alt="Great Wall of China winding through mountains">
+          <div class="site-card-body">
+            <h3>Great Wall of China</h3>
+            <span class="site-location">📍 Beijing, China</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>
+              A colossal defensive fortification spanning over 21,000 kilometers, constructed across northern China to protect historical empires.
+            </p>
+          </div>
+        </article>
+
+        <!-- Site 3: Pyramids of Giza -->
+        <article class="site-card">
+          <img src="images/pyramids.jpg" alt="Great Pyramids of Giza in Egypt">
+          <div class="site-card-body">
+            <h3>Pyramids of Giza</h3>
+            <span class="site-location">📍 Giza, Egypt</span>
+            <span class="badge badge-cultural">Cultural Heritage</span>
+            <p>
+              Standing for more than 4,500 years, the Great Pyramid of Khufu is the only surviving wonder of the Seven Wonders of the Ancient World.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="sites.html" class="btn-primary">View Full Directory of Sites &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Website Footer -->
+  <footer>
+    <p>&copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.</p>
+    <p>Designed with Semantic HTML5, CSS Flexbox &amp; Vanilla JavaScript.</p>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button type="button" id="backToTopBtn" title="Back to Top">&uarr;</button>
+
+  <!-- Link to External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

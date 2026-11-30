@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Heritage Sites Explorer - Contact &amp; Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>World Heritage Sites Explorer</h1>
+    <p>Discover and Protect the Wonders of Our Planet</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sites.html">Heritage Sites</a>
+    <a href="categories.html">Categories</a>
+    <a href="history.html">Historical Significance</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html" class="active">Contact / Feedback</a>
+    <button type="button" class="theme-btn" id="themeToggleBtn">🌙 Dark Mode</button>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main>
+    <section>
+      <h2 class="section-title">Contact &amp; Feedback</h2>
+      <p class="section-desc">Have a question or want to share feedback about a World Heritage Site? Send us a message using the form below.</p>
+
+      <!-- Feedback Form Container -->
+      <div class="form-container">
+        <!-- Dynamic Success Banner -->
+        <div id="successBanner" class="success-msg">
+          Thank you! Your feedback has been successfully submitted.
+        </div>
+
+        <form id="feedbackForm" novalidate>
+          <!-- Name Field -->
+          <div class="form-group">
+            <label for="nameInput">Your Full Name: *</label>
+            <input type="text" id="nameInput" placeholder="Enter your full name (e.g. Rahul Sharma)">
+            <p id="nameError" class="error-msg">Please enter your name (at least 3 characters).</p>
+          </div>
+
+          <!-- Email Field -->
+          <div class="form-group">
+            <label for="emailInput">Email Address: *</label>
+            <input type="email" id="emailInput" placeholder="Enter your email (e.g. name@example.com)">
+            <p id="emailError" class="error-msg">Please enter a valid email address.</p>
+          </div>
+
+          <!-- Country Field -->
+          <div class="form-group">
+            <label for="countrySelect">Select Your Country:</label>
+            <select id="countrySelect">
+              <option value="India">India</option>
+              <option value="United States">United States</option>
+              <option value="United Kingdom">United Kingdom</option>
+              <option value="China">China</option>
+              <option value="Egypt">Egypt</option>
+              <option value="Italy">Italy</option>
+              <option value="Peru">Peru</option>
+              <option value="Australia">Australia</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <!-- Message Field -->
+          <div class="form-group">
+            <label for="messageInput">Your Message / Feedback: *</label>
+            <textarea id="messageInput" rows="5" placeholder="Write your thoughts or queries about World Heritage Sites..."></textarea>
+            <p id="messageError" class="error-msg">Message must be at least 10 characters long.</p>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn-submit">Submit Feedback &rarr;</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- XML Demonstration Section -->
+    <section class="xml-demo-box">
+      <h3 style="color: var(--primary-blue); margin-bottom: 10px;">Interactive XML Data Demonstration</h3>
+      <p style="color: var(--light-text); max-width: 700px; margin: 0 auto 15px auto;">
+        This section demonstrates how structured data stored in <code>heritage.xml</code> can be loaded dynamically into the webpage using Vanilla JavaScript's <code>fetch()</code> API and <code>DOMParser</code>.
+      </p>
+
+      <button type="button" id="loadXmlBtn" class="btn-primary" style="margin-bottom: 12px;">
+        Load Heritage Sites from XML 📜
+      </button>
+
+      <p id="xmlStatusText" style="font-weight: bold;"></p>
+
+      <!-- Table placeholder populated by script.js -->
+      <div id="xmlOutputContainer" style="display: none;"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.</p>
+    <p>Designed with Semantic HTML5, CSS Flexbox &amp; Vanilla JavaScript.</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTopBtn" title="Back to Top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

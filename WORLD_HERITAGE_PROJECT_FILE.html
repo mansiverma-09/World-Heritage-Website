@@ -1,0 +1,2111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WEB TECHNOLOGY LAB (30261107) PROJECT FILE - WORLD HERITAGE SITES EXPLORER</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 15mm 18mm 15mm;
+      @bottom-center {
+        content: counter(page);
+        font-family: 'Times New Roman', serif;
+        font-size: 10pt;
+      }
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      color: #000000;
+      background: #FFFFFF;
+      margin: 0;
+      padding: 0;
+      line-height: 1.4;
+      font-size: 11pt;
+    }
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+    /* COVER PAGE STYLES */
+    .cover-page {
+      min-height: 96vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      padding: 25px 20px;
+    }
+    .inst-header h1 {
+      font-size: 16pt;
+      font-weight: bold;
+      margin: 0 0 4px 0;
+      color: #000000;
+      font-family: 'Times New Roman', serif;
+    }
+    .inst-header h2 {
+      font-size: 12pt;
+      font-weight: normal;
+      margin: 0 0 2px 0;
+    }
+    .inst-header p {
+      font-size: 10pt;
+      margin: 0 0 3px 0;
+    }
+    .naac-badge {
+      font-size: 11pt;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+    .logo-container {
+      margin: 20px auto;
+      text-align: center;
+    }
+    .mits-logo-svg {
+      width: 140px;
+      height: 140px;
+    }
+    .lab-title-box {
+      margin: 12px 0;
+    }
+    .lab-title-box h2 {
+      font-size: 14pt;
+      font-weight: bold;
+      text-decoration: underline;
+      margin: 0 0 6px 0;
+      letter-spacing: 0.5px;
+    }
+    .lab-title-box h3 {
+      font-size: 12pt;
+      font-weight: bold;
+      margin: 0;
+    }
+    .project-name-box {
+      border: 2px solid #000;
+      padding: 10px 25px;
+      margin: 15px 0;
+      display: inline-block;
+      background: #fdfdfd;
+    }
+    .project-name-box h2 {
+      font-size: 15pt;
+      font-weight: bold;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+    .degree-info h3 {
+      font-size: 12pt;
+      font-weight: bold;
+      margin: 0 0 3px 0;
+    }
+    .degree-info h4 {
+      font-size: 11pt;
+      font-weight: bold;
+      margin: 3px 0 0 0;
+    }
+    .degree-info p {
+      margin: 2px 0;
+      font-style: italic;
+    }
+    .student-mentor-grid {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 580px;
+      margin: 18px 0;
+      text-align: left;
+      font-size: 10.5pt;
+    }
+    .student-mentor-grid div {
+      line-height: 1.5;
+    }
+    .section-sub {
+      font-weight: bold;
+      text-decoration: underline;
+      margin-bottom: 4px;
+    }
+    .footer-dept h3 {
+      font-size: 11pt;
+      font-weight: bold;
+      margin: 0 0 3px 0;
+    }
+    .footer-dept p {
+      font-size: 9.5pt;
+      margin: 2px 0;
+    }
+
+    /* INNER REPORT STYLES */
+    .section-main-heading {
+      font-size: 16pt;
+      font-weight: bold;
+      text-align: center;
+      text-transform: uppercase;
+      text-decoration: underline;
+      margin: 25px 0 15px 0;
+    }
+    .file-heading {
+      font-size: 11pt;
+      font-weight: bold;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+      border-bottom: none;
+      padding: 6px 12px;
+      margin-top: 20px;
+      font-family: 'Courier New', Courier, monospace;
+    }
+    .code-block {
+      background-color: #fafafa;
+      border: 1px solid #ccc;
+      padding: 10px 14px;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 7.5pt;
+      line-height: 1.25;
+      white-space: pre-wrap;
+      word-break: break-all;
+      margin: 0 0 20px 0;
+      tab-size: 2;
+    }
+    .screenshot-figure {
+      text-align: center;
+      margin: 25px 0;
+      page-break-inside: avoid;
+    }
+    .screenshot-figure img {
+      max-width: 95%;
+      height: auto;
+      border: 1px solid #222;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+    }
+    .screenshot-caption {
+      font-weight: bold;
+      font-size: 10.5pt;
+      margin-top: 8px;
+    }
+    .thank-you-page {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .thank-you-page h1 {
+      font-size: 32pt;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+    .thank-you-page p {
+      font-size: 14pt;
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== COVER PAGE ==================== -->
+  <div class="cover-page">
+    <div class="inst-header">
+      <h1>MADHAV INSTITUTE OF TECHNOLOGY & SCIENCE, GWALIOR</h1>
+      <h2>(A Govt. Aided UGC AUTONOMOUS & NAAC A++ Accredited Institute Affiliated to RGPV, Bhopal)</h2>
+      <p>Race Course Road, Gola ka Mandir, Gwalior (M.P.) – 474005</p>
+      <div class="naac-badge">NAAC A++ Grade</div>
+    </div>
+
+    <div class="logo-container">
+      <!-- MITS Official Emblem SVG -->
+      <svg class="mits-logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="95" r="75" fill="none" stroke="#D32F2F" stroke-width="14"/>
+        <circle cx="100" cy="95" r="64" fill="#FFFFFF" stroke="#002171" stroke-width="3"/>
+        <circle cx="100" cy="95" r="48" fill="#FFF8E1" stroke="#F57C00" stroke-width="2"/>
+        <polygon points="100,58 107,80 130,80 111,94 118,116 100,102 82,116 89,94 70,80 93,80" fill="#FFA000"/>
+        <rect x="70" y="115" width="60" height="10" rx="3" fill="#D32F2F"/>
+        <text x="100" y="123" font-family="'Times New Roman', serif" font-size="7" font-weight="bold" fill="#FFFFFF" text-anchor="middle">MITS GWALIOR</text>
+        <path id="curveTop" d="M 38 95 A 62 62 0 0 1 162 95" fill="none"/>
+        <text font-family="'Times New Roman', serif" font-size="7.5" font-weight="bold" fill="#002171">
+          <textPath href="#curveTop" startOffset="50%" text-anchor="middle">MADHAV INSTITUTE OF TECHNOLOGY & SCIENCE</textPath>
+        </text>
+        <path id="curveBot" d="M 158 102 A 62 62 0 0 1 42 102" fill="none"/>
+        <text font-family="'Times New Roman', serif" font-size="7.5" font-weight="bold" fill="#002171">
+          <textPath href="#curveBot" startOffset="50%" text-anchor="middle">GWALIOR • ESTD. 1957</textPath>
+        </text>
+      </svg>
+    </div>
+
+    <div class="lab-title-box">
+      <h2>WEB TECHNOLOGY LAB FILE</h2>
+      <h3>COURSE CODE: 30261107</h3>
+    </div>
+
+    <div class="project-name-box">
+      <h2>WORLD HERITAGE SITES EXPLORER</h2>
+    </div>
+
+    <div class="degree-info">
+      <h3>BACHELOR OF TECHNOLOGY</h3>
+      <p>in</p>
+      <h4>COMPUTER SCIENCE AND BUSINESS SYSTEMS</h4>
+    </div>
+
+    <div class="student-mentor-grid">
+      <div>
+        <div class="section-sub">Submitted by:</div>
+        <div><strong>Name:</strong> Keerti Sharma</div>
+        <div><strong>Roll No:</strong> BTCB26O1033</div>
+        <div><strong>Semester:</strong> First</div>
+      </div>
+      <div>
+        <div class="section-sub">Faculty Mentor:</div>
+        <div><strong>Dr. Shradha Dubey</strong></div>
+        <div>Assistant Professor</div>
+        <div>Centre for CST, MITS</div>
+      </div>
+    </div>
+
+    <div class="footer-dept">
+      <h3>CENTRE FOR COMPUTER SCIENCE AND TECHNOLOGY</h3>
+      <p>January–June 2026</p>
+      <p>Batch 2026–30</p>
+    </div>
+  </div>
+
+  <!-- ==================== SOURCE CODE SECTION ==================== -->
+  <div class="page-break"></div>
+  <h1 class="section-main-heading">SOURCE CODE</h1>
+
+  <div class="file-heading">1. index.html (Home Page)</div>
+  <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;World Heritage Sites Explorer - Home&lt;/title&gt;
+  &lt;!-- Link to External Stylesheet --&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- Website Header --&gt;
+  &lt;header&gt;
+    &lt;h1&gt;World Heritage Sites Explorer&lt;/h1&gt;
+    &lt;p&gt;Discover and Protect the Wonders of Our Planet&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Navigation Menu Connecting All 6 Pages --&gt;
+  &lt;nav&gt;
+    &lt;a href=&quot;index.html&quot; class=&quot;active&quot;&gt;Home&lt;/a&gt;
+    &lt;a href=&quot;sites.html&quot;&gt;Heritage Sites&lt;/a&gt;
+    &lt;a href=&quot;categories.html&quot;&gt;Categories&lt;/a&gt;
+    &lt;a href=&quot;history.html&quot;&gt;Historical Significance&lt;/a&gt;
+    &lt;a href=&quot;gallery.html&quot;&gt;Gallery&lt;/a&gt;
+    &lt;a href=&quot;contact.html&quot;&gt;Contact / Feedback&lt;/a&gt;
+    &lt;button type=&quot;button&quot; class=&quot;theme-btn&quot; id=&quot;themeToggleBtn&quot;&gt;🌙 Dark Mode&lt;/button&gt;
+  &lt;/nav&gt;
+
+  &lt;!-- Main Content Area --&gt;
+  &lt;main&gt;
+    &lt;!-- Welcome Hero Section --&gt;
+    &lt;section class=&quot;hero-section&quot;&gt;
+      &lt;h2&gt;Welcome to World Heritage Sites Explorer&lt;/h2&gt;
+      &lt;p&gt;
+        Explore the most precious cultural, natural, and mixed treasures recognized by UNESCO. From the ancient pyramids of Egypt to the mist-covered peaks of Machu Picchu, take a virtual journey through the monuments that define human history.
+      &lt;/p&gt;
+      &lt;a href=&quot;sites.html&quot; class=&quot;btn-primary&quot;&gt;Explore All Heritage Sites &amp;rarr;&lt;/a&gt;
+    &lt;/section&gt;
+
+    &lt;!-- About UNESCO World Heritage Section --&gt;
+    &lt;section class=&quot;info-box&quot;&gt;
+      &lt;h3&gt;What is a UNESCO World Heritage Site?&lt;/h3&gt;
+      &lt;p&gt;
+        A World Heritage Site is a landmark or area with legal protection by an international convention administered by the United Nations Educational, Scientific and Cultural Organization (UNESCO). World Heritage Sites are designated by UNESCO for having cultural, historical, scientific or other form of significance.
+      &lt;/p&gt;
+      &lt;p&gt;
+        The sites are judged to contain &lt;strong&gt;&quot;cultural and natural heritage around the world considered to be of outstanding value to humanity.&quot;&lt;/strong&gt;
+      &lt;/p&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Cultural Heritage:&lt;/strong&gt; Historical monuments, architectural works, archaeological sites, and historic towns.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Natural Heritage:&lt;/strong&gt; Outstanding physical, biological, and geological formations, and habitats of threatened animal species.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Mixed Heritage:&lt;/strong&gt; Rare sites that fulfill both cultural and natural criteria simultaneously.&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Featured Heritage Sites Showcase --&gt;
+    &lt;section&gt;
+      &lt;h2 class=&quot;section-title&quot;&gt;Featured World Heritage Sites&lt;/h2&gt;
+      &lt;p class=&quot;section-desc&quot;&gt;Get a glimpse of some of the most visited and iconic UNESCO sites across the globe.&lt;/p&gt;
+
+      &lt;div class=&quot;cards-container&quot;&gt;
+        &lt;!-- Site 1: Taj Mahal --&gt;
+        &lt;article class=&quot;site-card&quot;&gt;
+          &lt;img src=&quot;images/tajmahal.jpg&quot; alt=&quot;Taj Mahal in Agra, India&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Taj Mahal&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Agra, India&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;
+              An iconic white marble mausoleum built between 1631 and 1648 by Emperor Shah Jahan in memory of his favorite wife, Mumtaz Mahal.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- Site 2: Great Wall of China --&gt;
+        &lt;article class=&quot;site-card&quot;&gt;
+          &lt;img src=&quot;images/greatwall.jpg&quot; alt=&quot;Great Wall of China winding through mountains&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Great Wall of China&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Beijing, China&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;
+              A colossal defensive fortification spanning over 21,000 kilometers, constructed across northern China to protect historical empires.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- Site 3: Pyramids of Giza --&gt;
+        &lt;article class=&quot;site-card&quot;&gt;
+          &lt;img src=&quot;images/pyramids.jpg&quot; alt=&quot;Great Pyramids of Giza in Egypt&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Pyramids of Giza&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Giza, Egypt&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;
+              Standing for more than 4,500 years, the Great Pyramid of Khufu is the only surviving wonder of the Seven Wonders of the Ancient World.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+      &lt;/div&gt;
+
+      &lt;div style=&quot;text-align: center; margin-top: 30px;&quot;&gt;
+        &lt;a href=&quot;sites.html&quot; class=&quot;btn-primary&quot;&gt;View Full Directory of Sites &amp;rarr;&lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Website Footer --&gt;
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.&lt;/p&gt;
+    &lt;p&gt;Designed with Semantic HTML5, CSS Flexbox &amp;amp; Vanilla JavaScript.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;!-- Floating Back to Top Button --&gt;
+  &lt;button type=&quot;button&quot; id=&quot;backToTopBtn&quot; title=&quot;Back to Top&quot;&gt;&amp;uarr;&lt;/button&gt;
+
+  &lt;!-- Link to External JavaScript --&gt;
+  &lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+  <div class="file-heading">2. sites.html (Heritage Sites Directory & Search/Filter)</div>
+  <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;World Heritage Sites Explorer - Heritage Sites Directory&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- Header --&gt;
+  &lt;header&gt;
+    &lt;h1&gt;World Heritage Sites Explorer&lt;/h1&gt;
+    &lt;p&gt;Discover and Protect the Wonders of Our Planet&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Navigation Bar --&gt;
+  &lt;nav&gt;
+    &lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;
+    &lt;a href=&quot;sites.html&quot; class=&quot;active&quot;&gt;Heritage Sites&lt;/a&gt;
+    &lt;a href=&quot;categories.html&quot;&gt;Categories&lt;/a&gt;
+    &lt;a href=&quot;history.html&quot;&gt;Historical Significance&lt;/a&gt;
+    &lt;a href=&quot;gallery.html&quot;&gt;Gallery&lt;/a&gt;
+    &lt;a href=&quot;contact.html&quot;&gt;Contact / Feedback&lt;/a&gt;
+    &lt;button type=&quot;button&quot; class=&quot;theme-btn&quot; id=&quot;themeToggleBtn&quot;&gt;🌙 Dark Mode&lt;/button&gt;
+  &lt;/nav&gt;
+
+  &lt;!-- Main Content --&gt;
+  &lt;main&gt;
+    &lt;section&gt;
+      &lt;h2 class=&quot;section-title&quot;&gt;UNESCO World Heritage Sites Directory&lt;/h2&gt;
+      &lt;p class=&quot;section-desc&quot;&gt;Search by site name or filter by category to explore world famous cultural, natural, and mixed landmarks.&lt;/p&gt;
+
+      &lt;!-- Live Search &amp; Category Filter Bar --&gt;
+      &lt;div class=&quot;filter-bar&quot;&gt;
+        &lt;label for=&quot;siteSearchInput&quot; class=&quot;sr-only&quot; style=&quot;display:none;&quot;&gt;Search Site:&lt;/label&gt;
+        &lt;input type=&quot;text&quot; id=&quot;siteSearchInput&quot; placeholder=&quot;🔍 Search site by name (e.g. Taj, Colosseum)...&quot;&gt;
+
+        &lt;label for=&quot;categoryFilterSelect&quot; class=&quot;sr-only&quot; style=&quot;display:none;&quot;&gt;Category:&lt;/label&gt;
+        &lt;select id=&quot;categoryFilterSelect&quot;&gt;
+          &lt;option value=&quot;All&quot;&gt;All Categories&lt;/option&gt;
+          &lt;option value=&quot;Cultural&quot;&gt;Cultural Heritage&lt;/option&gt;
+          &lt;option value=&quot;Natural&quot;&gt;Natural Heritage&lt;/option&gt;
+          &lt;option value=&quot;Mixed&quot;&gt;Mixed Heritage&lt;/option&gt;
+        &lt;/select&gt;
+      &lt;/div&gt;
+
+      &lt;div style=&quot;text-align: center; margin-bottom: 20px;&quot;&gt;
+        &lt;span id=&quot;resultCountText&quot; style=&quot;font-weight: bold; color: var(--light-text);&quot;&gt;Showing 11 Heritage Sites&lt;/span&gt;
+      &lt;/div&gt;
+
+      &lt;!-- 11 UNESCO Heritage Site Cards --&gt;
+      &lt;div class=&quot;cards-container&quot; id=&quot;sitesCardsList&quot;&gt;
+
+        &lt;!-- 1. Taj Mahal --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Taj Mahal&quot; data-category=&quot;Cultural&quot;&gt;
+          &lt;img src=&quot;images/tajmahal.jpg&quot; alt=&quot;Taj Mahal in Agra, India&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Taj Mahal&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Agra, India&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;An immense mausoleum of white marble, built between 1631 and 1648 by the Mughal emperor Shah Jahan in memory of his favorite wife, Mumtaz Mahal.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 2. Great Wall of China --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Great Wall of China&quot; data-category=&quot;Cultural&quot;&gt;
+          &lt;img src=&quot;images/greatwall.jpg&quot; alt=&quot;Great Wall of China&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Great Wall of China&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Beijing, China&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;Constructed over two millennia, this monumental fortification was built to protect agricultural regions from raids by nomadic pastoralists.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 3. Pyramids of Giza --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Pyramids of Giza&quot; data-category=&quot;Cultural&quot;&gt;
+          &lt;img src=&quot;images/pyramids.jpg&quot; alt=&quot;Pyramids of Giza in Egypt&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Pyramids of Giza&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Giza, Egypt&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;Ancient royal tombs constructed during Egypt&#x27;s Fourth Dynasty. Standing for over 4,500 years, they represent human engineering triumph.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 4. Machu Picchu --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Machu Picchu&quot; data-category=&quot;Mixed&quot;&gt;
+          &lt;img src=&quot;images/machupicchu.jpg&quot; alt=&quot;Machu Picchu in Peru&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Machu Picchu&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Cusco Region, Peru&lt;/span&gt;
+            &lt;span class=&quot;badge badge-mixed&quot;&gt;Mixed Heritage&lt;/span&gt;
+            &lt;p&gt;A 15th-century Inca citadel situated on a mountain ridge 2,430 metres above sea level, seamlessly blending human architecture and Andean nature.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 5. Colosseum --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Colosseum&quot; data-category=&quot;Cultural&quot;&gt;
+          &lt;img src=&quot;images/colosseum.jpg&quot; alt=&quot;Colosseum in Rome, Italy&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Colosseum&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Rome, Italy&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;The largest amphitheater built in the Roman Empire, completed in 80 AD, hosting gladiatorial contests and theatrical performances.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 6. Petra --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Petra&quot; data-category=&quot;Cultural&quot;&gt;
+          &lt;img src=&quot;images/petra.jpg&quot; alt=&quot;The Treasury at Petra, Jordan&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Petra&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Ma&#x27;an Governorate, Jordan&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;Famous rock-cut architecture carved directly into vibrant pink sandstone cliffs, established around the 4th century BC by Nabataean Arabs.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 7. Stonehenge --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Stonehenge&quot; data-category=&quot;Cultural&quot;&gt;
+          &lt;img src=&quot;images/stonehenge.jpg&quot; alt=&quot;Stonehenge megalithic circle in England&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Stonehenge&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Wiltshire, United Kingdom&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;A prehistoric megalithic stone circle monument erected around 2500 BC, aligned precisely with the sunrise of the summer solstice.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 8. Angkor Wat --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Angkor Wat&quot; data-category=&quot;Cultural&quot;&gt;
+          &lt;img src=&quot;images/angkorwat.jpg&quot; alt=&quot;Angkor Wat temple in Cambodia&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Angkor Wat&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Siem Reap, Cambodia&lt;/span&gt;
+            &lt;span class=&quot;badge badge-cultural&quot;&gt;Cultural Heritage&lt;/span&gt;
+            &lt;p&gt;The largest religious monument in the world, built by King Suryavarman II in the 12th century as a temple dedicated to Vishnu.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 9. Galapagos Islands --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Galapagos Islands&quot; data-category=&quot;Natural&quot;&gt;
+          &lt;img src=&quot;images/galapagos.jpg&quot; alt=&quot;Wildlife and scenery in Galapagos Islands&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Galapagos Islands&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Pacific Ocean, Ecuador&lt;/span&gt;
+            &lt;span class=&quot;badge badge-natural&quot;&gt;Natural Heritage&lt;/span&gt;
+            &lt;p&gt;A remote volcanic archipelago renowned for its distinct endemic wildlife that inspired Charles Darwin&#x27;s groundbreaking theory of evolution.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 10. Grand Canyon --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Grand Canyon&quot; data-category=&quot;Natural&quot;&gt;
+          &lt;img src=&quot;images/grandcanyon.jpg&quot; alt=&quot;Grand Canyon in Arizona, USA&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Grand Canyon&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Arizona, United States&lt;/span&gt;
+            &lt;span class=&quot;badge badge-natural&quot;&gt;Natural Heritage&lt;/span&gt;
+            &lt;p&gt;Carved by the Colorado River over millions of years, exposing nearly two billion years of Earth&#x27;s geological history in layered rock walls.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+        &lt;!-- 11. Mount Huangshan --&gt;
+        &lt;article class=&quot;site-card&quot; data-name=&quot;Mount Huangshan&quot; data-category=&quot;Mixed&quot;&gt;
+          &lt;img src=&quot;images/huangshan.jpg&quot; alt=&quot;Mount Huangshan in China&quot;&gt;
+          &lt;div class=&quot;site-card-body&quot;&gt;
+            &lt;h3&gt;Mount Huangshan&lt;/h3&gt;
+            &lt;span class=&quot;site-location&quot;&gt;📍 Anhui Province, China&lt;/span&gt;
+            &lt;span class=&quot;badge badge-mixed&quot;&gt;Mixed Heritage&lt;/span&gt;
+            &lt;p&gt;Celebrated for its scenery, twisted pine trees, and granite peaks, inspiring traditional Chinese landscape painting and classical poetry.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.&lt;/p&gt;
+    &lt;p&gt;Designed with Semantic HTML5, CSS Flexbox &amp;amp; Vanilla JavaScript.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;!-- Back to Top Button --&gt;
+  &lt;button type=&quot;button&quot; id=&quot;backToTopBtn&quot; title=&quot;Back to Top&quot;&gt;&amp;uarr;&lt;/button&gt;
+
+  &lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+  <div class="file-heading">3. categories.html (Cultural, Natural & Mixed Categories)</div>
+  <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;World Heritage Sites Explorer - Categories&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- Header --&gt;
+  &lt;header&gt;
+    &lt;h1&gt;World Heritage Sites Explorer&lt;/h1&gt;
+    &lt;p&gt;Discover and Protect the Wonders of Our Planet&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Navigation --&gt;
+  &lt;nav&gt;
+    &lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;
+    &lt;a href=&quot;sites.html&quot;&gt;Heritage Sites&lt;/a&gt;
+    &lt;a href=&quot;categories.html&quot; class=&quot;active&quot;&gt;Categories&lt;/a&gt;
+    &lt;a href=&quot;history.html&quot;&gt;Historical Significance&lt;/a&gt;
+    &lt;a href=&quot;gallery.html&quot;&gt;Gallery&lt;/a&gt;
+    &lt;a href=&quot;contact.html&quot;&gt;Contact / Feedback&lt;/a&gt;
+    &lt;button type=&quot;button&quot; class=&quot;theme-btn&quot; id=&quot;themeToggleBtn&quot;&gt;🌙 Dark Mode&lt;/button&gt;
+  &lt;/nav&gt;
+
+  &lt;!-- Main Content --&gt;
+  &lt;main&gt;
+    &lt;section&gt;
+      &lt;h2 class=&quot;section-title&quot;&gt;UNESCO World Heritage Categories&lt;/h2&gt;
+      &lt;p class=&quot;section-desc&quot;&gt;UNESCO classifies World Heritage Sites into three distinct categories based on international criteria defined in the World Heritage Convention.&lt;/p&gt;
+
+      &lt;!-- Category 1: Cultural Heritage --&gt;
+      &lt;article class=&quot;category-block&quot;&gt;
+        &lt;h3&gt;1. Cultural Heritage Sites&lt;/h3&gt;
+        &lt;p&gt;
+          Cultural heritage sites include historic buildings, ancient monuments, archaeological complexes, monumental sculptures, paintings, and cultural landscapes created through human ingenuity and historical events.
+        &lt;/p&gt;
+        &lt;p&gt;
+          To be inscribed as a Cultural site, the landmark must represent a masterpiece of human creative genius, exhibit an important interchange of human values, or bear exceptional testimony to a cultural tradition or civilization.
+        &lt;/p&gt;
+        &lt;h4&gt;Famous Cultural Examples:&lt;/h4&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;Taj Mahal (India):&lt;/strong&gt; Mughal white marble architecture symbolizing eternal love.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;The Colosseum (Italy):&lt;/strong&gt; The pinnacle of Roman imperial civil engineering.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Great Wall of China (China):&lt;/strong&gt; Historic military defense structure stretching thousands of kilometers.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Pyramids of Giza (Egypt):&lt;/strong&gt; Ancient stone pyramids constructed over four millennia ago.&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/article&gt;
+
+      &lt;!-- Category 2: Natural Heritage --&gt;
+      &lt;article class=&quot;category-block&quot;&gt;
+        &lt;h3&gt;2. Natural Heritage Sites&lt;/h3&gt;
+        &lt;p&gt;
+          Natural heritage sites consist of outstanding physical and biological formations, geological structures, and natural areas of exceptional beauty or scientific importance. They often serve as critical habitats for threatened plants and animals.
+        &lt;/p&gt;
+        &lt;p&gt;
+          These sites protect Earth&#x27;s record of life, ongoing ecological and biological processes in evolution, and areas of exceptional natural beauty and aesthetic importance.
+        &lt;/p&gt;
+        &lt;h4&gt;Famous Natural Examples:&lt;/h4&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;Galapagos Islands (Ecuador):&lt;/strong&gt; Isolated Pacific islands home to rare species that inspired Charles Darwin.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Grand Canyon National Park (USA):&lt;/strong&gt; Massive geological canyon carved by the Colorado River.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Great Barrier Reef (Australia):&lt;/strong&gt; The world&#x27;s largest coral reef ecosystem, visible from space.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Serengeti National Park (Tanzania):&lt;/strong&gt; Famous for the annual circular migration of millions of wildebeest and zebras.&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/article&gt;
+
+      &lt;!-- Category 3: Mixed Heritage --&gt;
+      &lt;article class=&quot;category-block&quot;&gt;
+        &lt;h3&gt;3. Mixed Cultural and Natural Heritage Sites&lt;/h3&gt;
+        &lt;p&gt;
+          Mixed heritage sites satisfy both cultural and natural criteria simultaneously. They represent unique places where human culture, indigenous traditions, or ancient architecture coexist with exceptional natural landscapes and biodiversity.
+        &lt;/p&gt;
+        &lt;p&gt;
+          Because fulfilling both criteria is difficult, mixed sites are relatively rare among the worldwide list of heritage monuments.
+        &lt;/p&gt;
+        &lt;h4&gt;Famous Mixed Examples:&lt;/h4&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;Machu Picchu (Peru):&lt;/strong&gt; Inca royal estate integrating complex stone masonry into the Andean cloud forest ecosystem.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Mount Huangshan (China):&lt;/strong&gt; Renowned granite peaks and pine trees that inspired classic Chinese art and literature.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Tikal National Park (Guatemala):&lt;/strong&gt; Ancient Maya ceremonial pyramids surrounded by dense tropical rainforests.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Khangchendzonga National Park (India):&lt;/strong&gt; Spectacular Himalayan peaks sacred to Tibetan Buddhist and Lepcha traditions.&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/article&gt;
+
+      &lt;div style=&quot;text-align: center; margin-top: 35px;&quot;&gt;
+        &lt;a href=&quot;sites.html&quot; class=&quot;btn-primary&quot;&gt;Browse All Sites in Each Category &amp;rarr;&lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.&lt;/p&gt;
+    &lt;p&gt;Designed with Semantic HTML5, CSS Flexbox &amp;amp; Vanilla JavaScript.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;!-- Back to Top Button --&gt;
+  &lt;button type=&quot;button&quot; id=&quot;backToTopBtn&quot; title=&quot;Back to Top&quot;&gt;&amp;uarr;&lt;/button&gt;
+
+  &lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+  <div class="file-heading">4. history.html (Historical Significance & Timeline)</div>
+  <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;World Heritage Sites Explorer - Historical Significance&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- Header --&gt;
+  &lt;header&gt;
+    &lt;h1&gt;World Heritage Sites Explorer&lt;/h1&gt;
+    &lt;p&gt;Discover and Protect the Wonders of Our Planet&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Navigation --&gt;
+  &lt;nav&gt;
+    &lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;
+    &lt;a href=&quot;sites.html&quot;&gt;Heritage Sites&lt;/a&gt;
+    &lt;a href=&quot;categories.html&quot;&gt;Categories&lt;/a&gt;
+    &lt;a href=&quot;history.html&quot; class=&quot;active&quot;&gt;Historical Significance&lt;/a&gt;
+    &lt;a href=&quot;gallery.html&quot;&gt;Gallery&lt;/a&gt;
+    &lt;a href=&quot;contact.html&quot;&gt;Contact / Feedback&lt;/a&gt;
+    &lt;button type=&quot;button&quot; class=&quot;theme-btn&quot; id=&quot;themeToggleBtn&quot;&gt;🌙 Dark Mode&lt;/button&gt;
+  &lt;/nav&gt;
+
+  &lt;!-- Main Content Area --&gt;
+  &lt;main&gt;
+    &lt;section&gt;
+      &lt;h2 class=&quot;section-title&quot;&gt;The Value and Historical Significance&lt;/h2&gt;
+      &lt;p class=&quot;section-desc&quot;&gt;Understanding why conserving World Heritage Sites is vital for preserving human memory, cultural diversity, and ecological balance.&lt;/p&gt;
+
+      &lt;!-- Importance Box with Ordered List --&gt;
+      &lt;article class=&quot;info-box&quot;&gt;
+        &lt;h3&gt;Why are World Heritage Sites Important?&lt;/h3&gt;
+        &lt;p&gt;
+          World Heritage Sites hold universal value that transcends national boundaries. Preserving these sites ensures that future generations can understand the origins of human civilisations, appreciate architectural marvels, and protect delicate ecosystems.
+        &lt;/p&gt;
+        &lt;h4&gt;Key Global Objectives of Heritage Conservation:&lt;/h4&gt;
+        &lt;ol&gt;
+          &lt;li&gt;&lt;strong&gt;Preserving Human Identity:&lt;/strong&gt; They serve as tangible links to our ancestors&#x27; philosophies, achievements, and cultures.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;International Cooperation:&lt;/strong&gt; Encourages treaty nations to collaborate during conflicts, natural disasters, and climate challenges.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Environmental Protection:&lt;/strong&gt; Protects crucial biospheres, forests, and endangered wildlife habitats from industrial exploitation.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Sustainable Education &amp;amp; Tourism:&lt;/strong&gt; Generates cultural appreciation, educational opportunities, and sustainable livelihoods for local communities.&lt;/li&gt;
+        &lt;/ol&gt;
+      &lt;/article&gt;
+
+      &lt;!-- Historical Facts Box with Unordered List --&gt;
+      &lt;article class=&quot;info-box&quot;&gt;
+        &lt;h3&gt;Fascinating Historical Facts&lt;/h3&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;Ancient Longevity:&lt;/strong&gt; The Great Pyramid of Giza was the tallest man-made structure in the world for more than 3,800 years until Lincoln Cathedral was built in 1311.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Acoustic Marvel:&lt;/strong&gt; The Roman Colosseum had a massive retractable awning called the &lt;em&gt;velarium&lt;/em&gt; operated by Roman sailors to shade spectators from rain and sun.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Astronomical Precision:&lt;/strong&gt; Stonehenge was engineered with bluestones transported over 200 kilometers from Wales and aligned with solstices.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Earthquake Resistance:&lt;/strong&gt; Inca builders at Machu Picchu used &lt;em&gt;ashlar&lt;/em&gt; masonry where stones were shaped to fit without mortar, making walls shake during earthquakes and fall back into place.&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/article&gt;
+
+      &lt;!-- Chronological Historical Timeline Table --&gt;
+      &lt;article class=&quot;info-box&quot;&gt;
+        &lt;h3&gt;Chronological Timeline of Famous Heritage Monuments&lt;/h3&gt;
+        &lt;p&gt;A historical overview of when these celebrated monuments and conventions came into existence:&lt;/p&gt;
+
+        &lt;table class=&quot;timeline-table&quot;&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;Approximate Era&lt;/th&gt;
+              &lt;th&gt;Monuments / Milestone Event&lt;/th&gt;
+              &lt;th&gt;Location&lt;/th&gt;
+              &lt;th&gt;Significance&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;c. 2560 BC&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;Construction of Great Pyramid of Giza&lt;/td&gt;
+              &lt;td&gt;Egypt&lt;/td&gt;
+              &lt;td&gt;Built as a pharaonic tomb; sole surviving Wonder of the Ancient World.&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;c. 2500 BC&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;Construction of Stonehenge&lt;/td&gt;
+              &lt;td&gt;England, UK&lt;/td&gt;
+              &lt;td&gt;Prehistoric ceremonial and astronomical megalithic circle.&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;c. 700 BC – 1644 AD&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;Construction of Great Wall of China&lt;/td&gt;
+              &lt;td&gt;China&lt;/td&gt;
+              &lt;td&gt;Massive defensive wall built across dynasties to guard imperial frontiers.&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;70 – 80 AD&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;Opening of the Roman Colosseum&lt;/td&gt;
+              &lt;td&gt;Rome, Italy&lt;/td&gt;
+              &lt;td&gt;Largest amphitheater of ancient classical civilization.&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;1113 – 1150 AD&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;Construction of Angkor Wat&lt;/td&gt;
+              &lt;td&gt;Cambodia&lt;/td&gt;
+              &lt;td&gt;Monumental Khmer temple dedicated to Hindu and later Buddhist devotion.&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;c. 1450 AD&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;Founding of Machu Picchu&lt;/td&gt;
+              &lt;td&gt;Peru&lt;/td&gt;
+              &lt;td&gt;Inca royal mountain estate surviving the Spanish conquest undisturbed.&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;1631 – 1648 AD&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;Construction of Taj Mahal&lt;/td&gt;
+              &lt;td&gt;Agra, India&lt;/td&gt;
+              &lt;td&gt;Masterpiece of Mughal symmetrical white marble architecture.&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;1972 AD&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;UNESCO World Heritage Convention&lt;/td&gt;
+              &lt;td&gt;Paris, France&lt;/td&gt;
+              &lt;td&gt;International treaty adopted to identify and protect humanity&#x27;s heritage.&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      &lt;/article&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.&lt;/p&gt;
+    &lt;p&gt;Designed with Semantic HTML5, CSS Flexbox &amp;amp; Vanilla JavaScript.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;!-- Back to Top Button --&gt;
+  &lt;button type=&quot;button&quot; id=&quot;backToTopBtn&quot; title=&quot;Back to Top&quot;&gt;&amp;uarr;&lt;/button&gt;
+
+  &lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+  <div class="file-heading">5. gallery.html (Photographic Gallery with Flexbox & Hover Effects)</div>
+  <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;World Heritage Sites Explorer - Photo Gallery&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- Header --&gt;
+  &lt;header&gt;
+    &lt;h1&gt;World Heritage Sites Explorer&lt;/h1&gt;
+    &lt;p&gt;Discover and Protect the Wonders of Our Planet&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Navigation Bar --&gt;
+  &lt;nav&gt;
+    &lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;
+    &lt;a href=&quot;sites.html&quot;&gt;Heritage Sites&lt;/a&gt;
+    &lt;a href=&quot;categories.html&quot;&gt;Categories&lt;/a&gt;
+    &lt;a href=&quot;history.html&quot;&gt;Historical Significance&lt;/a&gt;
+    &lt;a href=&quot;gallery.html&quot; class=&quot;active&quot;&gt;Gallery&lt;/a&gt;
+    &lt;a href=&quot;contact.html&quot;&gt;Contact / Feedback&lt;/a&gt;
+    &lt;button type=&quot;button&quot; class=&quot;theme-btn&quot; id=&quot;themeToggleBtn&quot;&gt;🌙 Dark Mode&lt;/button&gt;
+  &lt;/nav&gt;
+
+  &lt;!-- Main Content Area --&gt;
+  &lt;main&gt;
+    &lt;section&gt;
+      &lt;h2 class=&quot;section-title&quot;&gt;World Heritage Sites Photo Gallery&lt;/h2&gt;
+      &lt;p class=&quot;section-desc&quot;&gt;A visual tour of breathtaking monuments, ancient cities, and natural wonders preserved for humanity.&lt;/p&gt;
+
+      &lt;!-- Flexbox Image Gallery --&gt;
+      &lt;div class=&quot;gallery-container&quot;&gt;
+
+        &lt;!-- 1. Taj Mahal --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/tajmahal.jpg&quot; alt=&quot;Taj Mahal in Agra, India&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Taj Mahal (India)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 2. Great Wall of China --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/greatwall.jpg&quot; alt=&quot;Great Wall of China&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Great Wall of China (China)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 3. Pyramids of Giza --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/pyramids.jpg&quot; alt=&quot;Pyramids of Giza in Egypt&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Pyramids of Giza (Egypt)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 4. Machu Picchu --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/machupicchu.jpg&quot; alt=&quot;Machu Picchu in Peru&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Machu Picchu (Peru)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 5. Colosseum --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/colosseum.jpg&quot; alt=&quot;Colosseum in Rome, Italy&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;The Roman Colosseum (Italy)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 6. Petra --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/petra.jpg&quot; alt=&quot;Treasury at Petra, Jordan&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Ancient City of Petra (Jordan)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 7. Stonehenge --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/stonehenge.jpg&quot; alt=&quot;Stonehenge in England&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Stonehenge (United Kingdom)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 8. Angkor Wat --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/angkorwat.jpg&quot; alt=&quot;Angkor Wat temple in Cambodia&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Angkor Wat (Cambodia)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 9. Galapagos Islands --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/galapagos.jpg&quot; alt=&quot;Galapagos Islands in Ecuador&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Galapagos Islands (Ecuador)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 10. Grand Canyon --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/grandcanyon.jpg&quot; alt=&quot;Grand Canyon in USA&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Grand Canyon National Park (USA)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 11. Mount Huangshan --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/huangshan.jpg&quot; alt=&quot;Mount Huangshan in China&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;Mount Huangshan (China)&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;!-- 12. UNESCO Panoramic Banner --&gt;
+        &lt;figure class=&quot;gallery-item&quot;&gt;
+          &lt;img src=&quot;images/hero-bg.jpg&quot; alt=&quot;UNESCO World Heritage Sites Overview&quot;&gt;
+          &lt;figcaption class=&quot;gallery-caption&quot;&gt;UNESCO Heritage Conservation&lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.&lt;/p&gt;
+    &lt;p&gt;Designed with Semantic HTML5, CSS Flexbox &amp;amp; Vanilla JavaScript.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;!-- Back to Top Button --&gt;
+  &lt;button type=&quot;button&quot; id=&quot;backToTopBtn&quot; title=&quot;Back to Top&quot;&gt;&amp;uarr;&lt;/button&gt;
+
+  &lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+  <div class="file-heading">6. contact.html (Feedback Form & XML DOM Demonstration)</div>
+  <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;World Heritage Sites Explorer - Contact &amp;amp; Feedback&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- Header --&gt;
+  &lt;header&gt;
+    &lt;h1&gt;World Heritage Sites Explorer&lt;/h1&gt;
+    &lt;p&gt;Discover and Protect the Wonders of Our Planet&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Navigation --&gt;
+  &lt;nav&gt;
+    &lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;
+    &lt;a href=&quot;sites.html&quot;&gt;Heritage Sites&lt;/a&gt;
+    &lt;a href=&quot;categories.html&quot;&gt;Categories&lt;/a&gt;
+    &lt;a href=&quot;history.html&quot;&gt;Historical Significance&lt;/a&gt;
+    &lt;a href=&quot;gallery.html&quot;&gt;Gallery&lt;/a&gt;
+    &lt;a href=&quot;contact.html&quot; class=&quot;active&quot;&gt;Contact / Feedback&lt;/a&gt;
+    &lt;button type=&quot;button&quot; class=&quot;theme-btn&quot; id=&quot;themeToggleBtn&quot;&gt;🌙 Dark Mode&lt;/button&gt;
+  &lt;/nav&gt;
+
+  &lt;!-- Main Content Area --&gt;
+  &lt;main&gt;
+    &lt;section&gt;
+      &lt;h2 class=&quot;section-title&quot;&gt;Contact &amp;amp; Feedback&lt;/h2&gt;
+      &lt;p class=&quot;section-desc&quot;&gt;Have a question or want to share feedback about a World Heritage Site? Send us a message using the form below.&lt;/p&gt;
+
+      &lt;!-- Feedback Form Container --&gt;
+      &lt;div class=&quot;form-container&quot;&gt;
+        &lt;!-- Dynamic Success Banner --&gt;
+        &lt;div id=&quot;successBanner&quot; class=&quot;success-msg&quot;&gt;
+          Thank you! Your feedback has been successfully submitted.
+        &lt;/div&gt;
+
+        &lt;form id=&quot;feedbackForm&quot; novalidate&gt;
+          &lt;!-- Name Field --&gt;
+          &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label for=&quot;nameInput&quot;&gt;Your Full Name: *&lt;/label&gt;
+            &lt;input type=&quot;text&quot; id=&quot;nameInput&quot; placeholder=&quot;Enter your full name (e.g. Rahul Sharma)&quot;&gt;
+            &lt;p id=&quot;nameError&quot; class=&quot;error-msg&quot;&gt;Please enter your name (at least 3 characters).&lt;/p&gt;
+          &lt;/div&gt;
+
+          &lt;!-- Email Field --&gt;
+          &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label for=&quot;emailInput&quot;&gt;Email Address: *&lt;/label&gt;
+            &lt;input type=&quot;email&quot; id=&quot;emailInput&quot; placeholder=&quot;Enter your email (e.g. name@example.com)&quot;&gt;
+            &lt;p id=&quot;emailError&quot; class=&quot;error-msg&quot;&gt;Please enter a valid email address.&lt;/p&gt;
+          &lt;/div&gt;
+
+          &lt;!-- Country Field --&gt;
+          &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label for=&quot;countrySelect&quot;&gt;Select Your Country:&lt;/label&gt;
+            &lt;select id=&quot;countrySelect&quot;&gt;
+              &lt;option value=&quot;India&quot;&gt;India&lt;/option&gt;
+              &lt;option value=&quot;United States&quot;&gt;United States&lt;/option&gt;
+              &lt;option value=&quot;United Kingdom&quot;&gt;United Kingdom&lt;/option&gt;
+              &lt;option value=&quot;China&quot;&gt;China&lt;/option&gt;
+              &lt;option value=&quot;Egypt&quot;&gt;Egypt&lt;/option&gt;
+              &lt;option value=&quot;Italy&quot;&gt;Italy&lt;/option&gt;
+              &lt;option value=&quot;Peru&quot;&gt;Peru&lt;/option&gt;
+              &lt;option value=&quot;Australia&quot;&gt;Australia&lt;/option&gt;
+              &lt;option value=&quot;Other&quot;&gt;Other&lt;/option&gt;
+            &lt;/select&gt;
+          &lt;/div&gt;
+
+          &lt;!-- Message Field --&gt;
+          &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label for=&quot;messageInput&quot;&gt;Your Message / Feedback: *&lt;/label&gt;
+            &lt;textarea id=&quot;messageInput&quot; rows=&quot;5&quot; placeholder=&quot;Write your thoughts or queries about World Heritage Sites...&quot;&gt;&lt;/textarea&gt;
+            &lt;p id=&quot;messageError&quot; class=&quot;error-msg&quot;&gt;Message must be at least 10 characters long.&lt;/p&gt;
+          &lt;/div&gt;
+
+          &lt;!-- Submit Button --&gt;
+          &lt;button type=&quot;submit&quot; class=&quot;btn-submit&quot;&gt;Submit Feedback &amp;rarr;&lt;/button&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- XML Demonstration Section --&gt;
+    &lt;section class=&quot;xml-demo-box&quot;&gt;
+      &lt;h3 style=&quot;color: var(--primary-blue); margin-bottom: 10px;&quot;&gt;Interactive XML Data Demonstration&lt;/h3&gt;
+      &lt;p style=&quot;color: var(--light-text); max-width: 700px; margin: 0 auto 15px auto;&quot;&gt;
+        This section demonstrates how structured data stored in &lt;code&gt;heritage.xml&lt;/code&gt; can be loaded dynamically into the webpage using Vanilla JavaScript&#x27;s &lt;code&gt;fetch()&lt;/code&gt; API and &lt;code&gt;DOMParser&lt;/code&gt;.
+      &lt;/p&gt;
+
+      &lt;button type=&quot;button&quot; id=&quot;loadXmlBtn&quot; class=&quot;btn-primary&quot; style=&quot;margin-bottom: 12px;&quot;&gt;
+        Load Heritage Sites from XML 📜
+      &lt;/button&gt;
+
+      &lt;p id=&quot;xmlStatusText&quot; style=&quot;font-weight: bold;&quot;&gt;&lt;/p&gt;
+
+      &lt;!-- Table placeholder populated by script.js --&gt;
+      &lt;div id=&quot;xmlOutputContainer&quot; style=&quot;display: none;&quot;&gt;&lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 World Heritage Sites Explorer. An Educational Web Technology Project.&lt;/p&gt;
+    &lt;p&gt;Designed with Semantic HTML5, CSS Flexbox &amp;amp; Vanilla JavaScript.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;!-- Back to Top Button --&gt;
+  &lt;button type=&quot;button&quot; id=&quot;backToTopBtn&quot; title=&quot;Back to Top&quot;&gt;&amp;uarr;&lt;/button&gt;
+
+  &lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+  <div class="file-heading">7. style.css (Complete Modern External CSS Stylesheet)</div>
+  <pre class="code-block">/* ==========================================================
+   Project: World Heritage Sites Explorer
+   File: style.css
+   Description: Simple, clean, beginner-friendly stylesheet
+   Theme: Blue, White, and Golden Accent Colors
+   ========================================================== */
+
+/* 1. Global Reset &amp; Variables */
+:root {
+  --primary-blue: #0F4C81;        /* Deep Classic UNESCO Blue */
+  --light-blue: #E8F1F8;          /* Light Sky Blue for Backgrounds */
+  --gold-accent: #D4AF37;         /* Elegant Golden Accent */
+  --gold-hover: #B89628;          /* Darker Gold for Hovers */
+  --dark-text: #222222;           /* Primary Body Text */
+  --light-text: #555555;          /* Secondary Muted Text */
+  --bg-color: #F8FAFC;            /* Clean Page Background */
+  --card-bg: #FFFFFF;             /* Pure White Card Background */
+  --border-color: #E2E8F0;        /* Subtle Border */
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Soft Shadow */
+}
+
+/* Dark Mode Theme Variables */
+[data-theme=&quot;dark&quot;] {
+  --primary-blue: #1E3A8A;
+  --light-blue: #1E293B;
+  --dark-text: #F8FAFC;
+  --light-text: #CBD5E1;
+  --bg-color: #0F172A;
+  --card-bg: #1E293B;
+  --border-color: #334155;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: &#x27;Segoe UI&#x27;, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--dark-text);
+  line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 2. Header and Navigation */
+header {
+  background-color: var(--primary-blue);
+  color: #FFFFFF;
+  padding: 20px 10px;
+  text-align: center;
+  border-bottom: 4px solid var(--gold-accent);
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 15px;
+  color: #E0E7FF;
+}
+
+/* Sticky Navigation Bar */
+nav {
+  background-color: #0A2F54;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 8px 16px;
+  margin: 4px 6px;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: var(--gold-accent);
+  color: #0A2F54;
+}
+
+/* Theme Toggle Button inside Navigation */
+.theme-btn {
+  background-color: transparent;
+  color: var(--gold-accent);
+  border: 1px solid var(--gold-accent);
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  margin-left: 15px;
+  transition: all 0.2s;
+}
+
+.theme-btn:hover {
+  background-color: var(--gold-accent);
+  color: #0A2F54;
+}
+
+/* 3. Main Container */
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Welcome Hero Section */
+.hero-section {
+  background: linear-gradient(rgba(15, 76, 129, 0.75), rgba(10, 47, 84, 0.85)), url(&#x27;images/hero-bg.jpg&#x27;);
+  background-size: cover;
+  background-position: center;
+  color: #FFFFFF;
+  padding: 60px 25px;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 35px;
+  box-shadow: var(--shadow);
+}
+
+.hero-section h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+  color: #FFFFFF;
+}
+
+.hero-section p {
+  font-size: 17px;
+  max-width: 750px;
+  margin: 0 auto 20px auto;
+  line-height: 1.7;
+  color: #F1F5F9;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--gold-accent);
+  color: #0A2F54;
+  padding: 10px 22px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--gold-hover);
+}
+
+/* Section Headings */
+.section-title {
+  text-align: center;
+  color: var(--primary-blue);
+  font-size: 26px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+[data-theme=&quot;dark&quot;] .section-title {
+  color: #93C5FD;
+}
+
+.section-desc {
+  text-align: center;
+  color: var(--light-text);
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  font-size: 15px;
+}
+
+/* 4. Search and Filter Bar */
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+  background-color: var(--card-bg);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+}
+
+.filter-bar input[type=&quot;text&quot;] {
+  padding: 9px 14px;
+  font-size: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  width: 260px;
+  background-color: var(--bg-color);
+  color: var(--dark-text);
+}
+
+.filter-bar select {
+  padding: 9px 14px;
+  font-size: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--bg-color);
+  color: var(--dark-text);
+  cursor: pointer;
+}
+
+/* 5. Flexbox Cards (Heritage Sites) */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.site-card {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.site-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.site-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--gold-accent);
+}
+
+.site-card-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.site-card-body h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+  color: var(--primary-blue);
+}
+
+[data-theme=&quot;dark&quot;] .site-card-body h3 {
+  color: #93C5FD;
+}
+
+.site-location {
+  font-size: 14px;
+  color: var(--light-text);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+
+.badge-cultural {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.badge-natural {
+  background-color: #DCFCE7;
+  color: #166534;
+}
+
+.badge-mixed {
+  background-color: #E0E7FF;
+  color: #3730A3;
+}
+
+.site-card-body p {
+  font-size: 14px;
+  color: var(--light-text);
+  line-height: 1.5;
+}
+
+/* 6. Categories Page Styles */
+.category-block {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: var(--shadow);
+  border-left: 6px solid var(--gold-accent);
+}
+
+.category-block h3 {
+  color: var(--primary-blue);
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+[data-theme=&quot;dark&quot;] .category-block h3 {
+  color: #93C5FD;
+}
+
+.category-block p {
+  color: var(--light-text);
+  margin-bottom: 12px;
+}
+
+.category-block ul {
+  margin-left: 20px;
+  color: var(--light-text);
+}
+
+.category-block li {
+  margin-bottom: 6px;
+}
+
+/* 7. History &amp; Timeline Styles */
+.info-box {
+  background-color: var(--card-bg);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin-bottom: 25px;
+}
+
+.info-box h3 {
+  color: var(--primary-blue);
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+[data-theme=&quot;dark&quot;] .info-box h3 {
+  color: #93C5FD;
+}
+
+.info-box p {
+  color: var(--light-text);
+  margin-bottom: 12px;
+}
+
+.info-box ul, .info-box ol {
+  margin-left: 22px;
+  color: var(--light-text);
+}
+
+.info-box li {
+  margin-bottom: 8px;
+}
+
+/* Historical Timeline Table */
+.timeline-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+.timeline-table th, .timeline-table td {
+  border: 1px solid var(--border-color);
+  padding: 12px;
+  text-align: left;
+}
+
+.timeline-table th {
+  background-color: var(--primary-blue);
+  color: #FFFFFF;
+}
+
+.timeline-table tr:nth-child(even) {
+  background-color: var(--light-blue);
+}
+
+/* 8. Gallery Flexbox Layout */
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.gallery-item {
+  width: 320px;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-caption {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--dark-text);
+}
+
+/* 9. Contact / Feedback Form */
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: var(--card-bg);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--gold-accent);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: var(--bg-color);
+  color: var(--dark-text);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: var(--primary-blue);
+  color: #FFFFFF;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+  background-color: #0A2F54;
+}
+
+/* Success Message */
+.success-msg {
+  display: none;
+  background-color: #DEF7EC;
+  color: #03543F;
+  border: 1px solid #31C48D;
+  padding: 14px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Error message */
+.error-msg {
+  color: #E02424;
+  font-size: 13px;
+  margin-top: 4px;
+  display: none;
+}
+
+/* 10. XML Demonstration Section */
+.xml-demo-box {
+  background-color: var(--card-bg);
+  border: 2px dashed var(--gold-accent);
+  padding: 25px;
+  border-radius: 8px;
+  margin-top: 35px;
+  text-align: center;
+}
+
+.xml-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.xml-table th, .xml-table td {
+  border: 1px solid var(--border-color);
+  padding: 10px;
+}
+
+.xml-table th {
+  background-color: var(--primary-blue);
+  color: #FFFFFF;
+}
+
+/* 11. Footer &amp; Back-to-Top Button */
+footer {
+  background-color: #0A2F54;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+  border-top: 3px solid var(--gold-accent);
+}
+
+footer p {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* Back to Top Floating Button */
+#backToTopBtn {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: var(--gold-accent);
+  color: #0A2F54;
+  border: none;
+  padding: 10px 15px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 99;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#backToTopBtn:hover {
+  background-color: var(--gold-hover);
+  transform: translateY(-3px);
+}
+
+/* 12. Responsive Media Queries */
+@media screen and (max-width: 768px) {
+  header h1 {
+    font-size: 24px;
+  }
+  nav {
+    flex-direction: column;
+    padding: 10px;
+  }
+  nav a {
+    margin: 4px 0;
+    width: 100%;
+    text-align: center;
+  }
+  .theme-btn {
+    margin: 8px 0 0 0;
+    width: 100%;
+  }
+  .hero-section {
+    padding: 40px 15px;
+  }
+  .hero-section h2 {
+    font-size: 24px;
+  }
+  .filter-bar {
+    flex-direction: column;
+    width: 100%;
+  }
+  .filter-bar input[type=&quot;text&quot;],
+  .filter-bar select {
+    width: 100%;
+  }
+  .site-card,
+  .gallery-item {
+    width: 100%;
+  }
+}
+</pre>
+
+  <div class="file-heading">8. script.js (Interactive JavaScript - Search, Filter, Theme, Validation, XML)</div>
+  <pre class="code-block">/**
+ * Project: World Heritage Sites Explorer
+ * File: script.js
+ * Description: Clean, beginner-friendly Vanilla JavaScript for:
+ *  1. Live Search by Site Name
+ *  2. Category Filter (Cultural / Natural / Mixed)
+ *  3. Dark Mode / Light Mode Switcher
+ *  4. Form Validation with Feedback Message
+ *  5. Back to Top Smooth Scrolling
+ *  6. XML Asynchronous Data Loader (DOMParser)
+ */
+
+document.addEventListener(&quot;DOMContentLoaded&quot;, function () {
+  // 1. Initialize Dark Mode Switcher
+  initTheme();
+
+  // 2. Initialize Back to Top Button
+  initBackToTop();
+
+  // 3. Initialize Search and Filter on Sites Page
+  initSearchAndFilter();
+
+  // 4. Initialize Contact Form Validation on Contact Page
+  initFormValidation();
+
+  // 5. Initialize XML Loader
+  initXmlLoader();
+});
+
+/* ==========================================================
+   Feature 1: Dark Mode / Light Mode Switcher
+   ========================================================== */
+function initTheme() {
+  const themeBtn = document.getElementById(&quot;themeToggleBtn&quot;);
+  if (!themeBtn) return;
+
+  // Check saved theme in localStorage or default to &#x27;light&#x27;
+  const savedTheme = localStorage.getItem(&quot;heritage_theme&quot;) || &quot;light&quot;;
+  document.documentElement.setAttribute(&quot;data-theme&quot;, savedTheme);
+  updateThemeButton(savedTheme);
+
+  // Toggle theme on button click
+  themeBtn.addEventListener(&quot;click&quot;, function () {
+    const currentTheme = document.documentElement.getAttribute(&quot;data-theme&quot;);
+    const newTheme = currentTheme === &quot;dark&quot; ? &quot;light&quot; : &quot;dark&quot;;
+
+    document.documentElement.setAttribute(&quot;data-theme&quot;, newTheme);
+    localStorage.setItem(&quot;heritage_theme&quot;, newTheme);
+    updateThemeButton(newTheme);
+  });
+
+  function updateThemeButton(theme) {
+    if (theme === &quot;dark&quot;) {
+      themeBtn.textContent = &quot;☀️ Light Mode&quot;;
+    } else {
+      themeBtn.textContent = &quot;🌙 Dark Mode&quot;;
+    }
+  }
+}
+
+/* ==========================================================
+   Feature 2: Back to Top Button
+   ========================================================== */
+function initBackToTop() {
+  const topBtn = document.getElementById(&quot;backToTopBtn&quot;);
+  if (!topBtn) return;
+
+  // Show button when user scrolls down 250px
+  window.addEventListener(&quot;scroll&quot;, function () {
+    if (window.scrollY &gt; 250) {
+      topBtn.style.display = &quot;block&quot;;
+    } else {
+      topBtn.style.display = &quot;none&quot;;
+    }
+  });
+
+  // Smooth scroll back to top when clicked
+  topBtn.addEventListener(&quot;click&quot;, function () {
+    window.scrollTo({
+      top: 0,
+      behavior: &quot;smooth&quot;
+    });
+  });
+}
+
+/* ==========================================================
+   Feature 3: Live Search and Category Filter (Sites Page)
+   ========================================================== */
+function initSearchAndFilter() {
+  const searchInput = document.getElementById(&quot;siteSearchInput&quot;);
+  const categorySelect = document.getElementById(&quot;categoryFilterSelect&quot;);
+  const cards = document.querySelectorAll(&quot;.site-card&quot;);
+  const resultCount = document.getElementById(&quot;resultCountText&quot;);
+
+  if (!cards.length) return;
+
+  function filterSites() {
+    const query = searchInput ? searchInput.value.trim().toLowerCase() : &quot;&quot;;
+    const selectedCategory = categorySelect ? categorySelect.value : &quot;All&quot;;
+    let visibleCount = 0;
+
+    cards.forEach(function (card) {
+      const siteName = (card.getAttribute(&quot;data-name&quot;) || &quot;&quot;).toLowerCase();
+      const siteCategory = card.getAttribute(&quot;data-category&quot;) || &quot;&quot;;
+
+      const matchesSearch = siteName.includes(query);
+      const matchesCategory = selectedCategory === &quot;All&quot; || siteCategory === selectedCategory;
+
+      if (matchesSearch &amp;&amp; matchesCategory) {
+        card.style.display = &quot;flex&quot;;
+        visibleCount++;
+      } else {
+        card.style.display = &quot;none&quot;;
+      }
+    });
+
+    if (resultCount) {
+      resultCount.textContent = &quot;Showing &quot; + visibleCount + &quot; of &quot; + cards.length + &quot; Heritage Sites&quot;;
+    }
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener(&quot;input&quot;, filterSites);
+  }
+
+  if (categorySelect) {
+    categorySelect.addEventListener(&quot;change&quot;, filterSites);
+  }
+}
+
+/* ==========================================================
+   Feature 4: Contact / Feedback Form Validation (Contact Page)
+   ========================================================== */
+function initFormValidation() {
+  const feedbackForm = document.getElementById(&quot;feedbackForm&quot;);
+  if (!feedbackForm) return;
+
+  feedbackForm.addEventListener(&quot;submit&quot;, function (e) {
+    e.preventDefault(); // Prevent default page refresh
+
+    const nameInput = document.getElementById(&quot;nameInput&quot;);
+    const emailInput = document.getElementById(&quot;emailInput&quot;);
+    const countrySelect = document.getElementById(&quot;countrySelect&quot;);
+    const messageInput = document.getElementById(&quot;messageInput&quot;);
+
+    const nameError = document.getElementById(&quot;nameError&quot;);
+    const emailError = document.getElementById(&quot;emailError&quot;);
+    const messageError = document.getElementById(&quot;messageError&quot;);
+    const successBanner = document.getElementById(&quot;successBanner&quot;);
+
+    let isValid = true;
+
+    // 1. Validate Name (minimum 3 characters)
+    if (nameInput.value.trim().length &lt; 3) {
+      nameError.style.display = &quot;block&quot;;
+      nameError.textContent = &quot;Please enter a valid name (at least 3 characters).&quot;;
+      isValid = false;
+    } else {
+      nameError.style.display = &quot;none&quot;;
+    }
+
+    // 2. Validate Email using regex pattern
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(emailInput.value.trim())) {
+      emailError.style.display = &quot;block&quot;;
+      emailError.textContent = &quot;Please enter a valid email address.&quot;;
+      isValid = false;
+    } else {
+      emailError.style.display = &quot;none&quot;;
+    }
+
+    // 3. Validate Message (minimum 10 characters)
+    if (messageInput.value.trim().length &lt; 10) {
+      messageError.style.display = &quot;block&quot;;
+      messageError.textContent = &quot;Message must be at least 10 characters long.&quot;;
+      isValid = false;
+    } else {
+      messageError.style.display = &quot;none&quot;;
+    }
+
+    // If all fields are valid, show success message
+    if (isValid) {
+      successBanner.style.display = &quot;block&quot;;
+      successBanner.textContent = &quot;Thank you, &quot; + nameInput.value.trim() + &quot;! Your feedback has been successfully submitted.&quot;;
+
+      // Reset the form
+      feedbackForm.reset();
+
+      // Automatically hide the message after 6 seconds
+      setTimeout(function () {
+        successBanner.style.display = &quot;none&quot;;
+      }, 6000);
+    }
+  });
+}
+
+/* ==========================================================
+   Feature 5: XML Asynchronous Data Loader (DOMParser Demo)
+   ========================================================== */
+function initXmlLoader() {
+  const loadXmlBtn = document.getElementById(&quot;loadXmlBtn&quot;);
+  const xmlOutput = document.getElementById(&quot;xmlOutputContainer&quot;);
+  const xmlStatus = document.getElementById(&quot;xmlStatusText&quot;);
+
+  if (!loadXmlBtn || !xmlOutput) return;
+
+  loadXmlBtn.addEventListener(&quot;click&quot;, function () {
+    if (xmlStatus) {
+      xmlStatus.textContent = &quot;Fetching and reading heritage.xml...&quot;;
+      xmlStatus.style.color = &quot;var(--primary-blue)&quot;;
+    }
+
+    fetch(&quot;heritage.xml&quot;)
+      .then(function (response) {
+        if (!response.ok) {
+          throw new Error(&quot;HTTP error: &quot; + response.status);
+        }
+        return response.text();
+      })
+      .then(function (xmlString) {
+        // Parse the XML string into an XML DOM Document
+        const parser = new DOMParser();
+        const xmlDoc = parser.parseFromString(xmlString, &quot;text/xml&quot;);
+
+        const sites = xmlDoc.querySelectorAll(&quot;site&quot;);
+        let htmlTable = `
+          &lt;table class=&quot;xml-table&quot;&gt;
+            &lt;thead&gt;
+              &lt;tr&gt;
+                &lt;th&gt;ID&lt;/th&gt;
+                &lt;th&gt;Site Name&lt;/th&gt;
+                &lt;th&gt;Country&lt;/th&gt;
+                &lt;th&gt;Category&lt;/th&gt;
+                &lt;th&gt;Year&lt;/th&gt;
+                &lt;th&gt;Historical Significance&lt;/th&gt;
+              &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+        `;
+
+        sites.forEach(function (site) {
+          const id = site.querySelector(&quot;id&quot;) ? site.querySelector(&quot;id&quot;).textContent : &quot;&quot;;
+          const name = site.querySelector(&quot;name&quot;) ? site.querySelector(&quot;name&quot;).textContent : &quot;&quot;;
+          const country = site.querySelector(&quot;country&quot;) ? site.querySelector(&quot;country&quot;).textContent : &quot;&quot;;
+          const category = site.querySelector(&quot;category&quot;) ? site.querySelector(&quot;category&quot;).textContent : &quot;&quot;;
+          const year = site.querySelector(&quot;year&quot;) ? site.querySelector(&quot;year&quot;).textContent : &quot;&quot;;
+          const significance = site.querySelector(&quot;significance&quot;) ? site.querySelector(&quot;significance&quot;).textContent : &quot;&quot;;
+
+          htmlTable += `
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;#${id}&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;${name}&lt;/strong&gt;&lt;/td&gt;
+              &lt;td&gt;${country}&lt;/td&gt;
+              &lt;td&gt;&lt;span class=&quot;badge badge-${category.toLowerCase()}&quot;&gt;${category}&lt;/span&gt;&lt;/td&gt;
+              &lt;td&gt;${year}&lt;/td&gt;
+              &lt;td&gt;${significance}&lt;/td&gt;
+            &lt;/tr&gt;
+          `;
+        });
+
+        htmlTable += `
+            &lt;/tbody&gt;
+          &lt;/table&gt;
+        `;
+
+        xmlOutput.innerHTML = htmlTable;
+        xmlOutput.style.display = &quot;block&quot;;
+
+        if (xmlStatus) {
+          xmlStatus.textContent = &quot;Successfully loaded &quot; + sites.length + &quot; sites from heritage.xml!&quot;;
+          xmlStatus.style.color = &quot;#166534&quot;;
+        }
+      })
+      .catch(function (error) {
+        console.error(&quot;XML Load Error:&quot;, error);
+        if (xmlStatus) {
+          xmlStatus.textContent = &quot;Notice: To fetch XML via JavaScript, run using VS Code Live Server.&quot;;
+          xmlStatus.style.color = &quot;#92400E&quot;;
+        }
+      });
+  });
+}
+</pre>
+
+  <div class="file-heading">9. heritage.xml (Structured UNESCO World Heritage XML Database)</div>
+  <pre class="code-block">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!-- 
+  Project: World Heritage Sites Explorer
+  File: heritage.xml
+  Description: Structured XML database of UNESCO World Heritage Sites
+--&gt;
+&lt;heritageSites&gt;
+    &lt;site&gt;
+        &lt;id&gt;1&lt;/id&gt;
+        &lt;name&gt;Taj Mahal&lt;/name&gt;
+        &lt;country&gt;India&lt;/country&gt;
+        &lt;category&gt;Cultural&lt;/category&gt;
+        &lt;year&gt;1983&lt;/year&gt;
+        &lt;significance&gt;An immense mausoleum of white marble, built in Agra between 1631 and 1648 by the Mughal emperor Shah Jahan in memory of his favourite wife, Mumtaz Mahal. It is universally admired as a masterpiece of Muslim art in India.&lt;/significance&gt;
+        &lt;image&gt;images/tajmahal.jpg&lt;/image&gt;
+    &lt;/site&gt;
+
+    &lt;site&gt;
+        &lt;id&gt;2&lt;/id&gt;
+        &lt;name&gt;Great Wall of China&lt;/name&gt;
+        &lt;country&gt;China&lt;/country&gt;
+        &lt;category&gt;Cultural&lt;/category&gt;
+        &lt;year&gt;1987&lt;/year&gt;
+        &lt;significance&gt;Continuously built from the 3rd century BC to the 17th century AD across northern China to defend imperial borders. Stretching thousands of kilometers, it is one of the greatest military architectural feats in human history.&lt;/significance&gt;
+        &lt;image&gt;images/greatwall.jpg&lt;/image&gt;
+    &lt;/site&gt;
+
+    &lt;site&gt;
+        &lt;id&gt;3&lt;/id&gt;
+        &lt;name&gt;Pyramids of Giza&lt;/name&gt;
+        &lt;country&gt;Egypt&lt;/country&gt;
+        &lt;category&gt;Cultural&lt;/category&gt;
+        &lt;year&gt;1979&lt;/year&gt;
+        &lt;significance&gt;The ancient necropolis containing the Great Pyramid of Khufu, Khafre, Menkaure, and the Great Sphinx. Standing for over 4,500 years, the Great Pyramid is the sole surviving Wonder of the Ancient World.&lt;/significance&gt;
+        &lt;image&gt;images/pyramids.jpg&lt;/image&gt;
+    &lt;/site&gt;
+
+    &lt;site&gt;
+        &lt;id&gt;4&lt;/id&gt;
+        &lt;name&gt;Machu Picchu&lt;/name&gt;
+        &lt;country&gt;Peru&lt;/country&gt;
+        &lt;category&gt;Mixed&lt;/category&gt;
+        &lt;year&gt;1983&lt;/year&gt;
+        &lt;significance&gt;Perched high in the Andes Mountains 2,430 meters above sea level, this 15th-century Inca sanctuary combines breathtaking monumental stone engineering with outstanding biological diversity in the cloud forests.&lt;/significance&gt;
+        &lt;image&gt;images/machupicchu.jpg&lt;/image&gt;
+    &lt;/site&gt;
+
+    &lt;site&gt;
+        &lt;id&gt;5&lt;/id&gt;
+        &lt;name&gt;Colosseum&lt;/name&gt;
+        &lt;country&gt;Italy&lt;/country&gt;
+        &lt;category&gt;Cultural&lt;/category&gt;
+        &lt;year&gt;1980&lt;/year&gt;
+        &lt;significance&gt;Constructed of travertine limestone and concrete under the Flavian emperors in 70-80 AD, this monumental oval amphitheatre could hold over 50,000 spectators and symbolizes the architectural prowess of the Roman Empire.&lt;/significance&gt;
+        &lt;image&gt;images/colosseum.jpg&lt;/image&gt;
+    &lt;/site&gt;
+
+    &lt;site&gt;
+        &lt;id&gt;6&lt;/id&gt;
+        &lt;name&gt;Galapagos Islands&lt;/name&gt;
+        &lt;country&gt;Ecuador&lt;/country&gt;
+        &lt;category&gt;Natural&lt;/category&gt;
+        &lt;year&gt;1978&lt;/year&gt;
+        &lt;significance&gt;A volcanic archipelago in the Pacific Ocean whose unusual animal life inspired Charles Darwin&#x27;s theory of evolution by natural selection following his historic visit in 1835.&lt;/significance&gt;
+        &lt;image&gt;images/galapagos.jpg&lt;/image&gt;
+    &lt;/site&gt;
+&lt;/heritageSites&gt;
+</pre>
+
+  <!-- ==================== SCREENSHOT OUTPUT SECTION ==================== -->
+  <div class="page-break"></div>
+  <h1 class="section-main-heading">SCREENSHOT OUTPUT</h1>
+
+  <div class="screenshot-figure">
+    <img src="fig1_home.png" alt="Fig. 1: Home Page of World Heritage Sites Explorer">
+    <div class="screenshot-caption">Fig. 1: Home Page of World Heritage Sites Explorer</div>
+  </div>
+
+  <div class="screenshot-figure">
+    <img src="fig2_sites.png" alt="Fig. 2: Heritage Sites Directory with Live Search and Filter">
+    <div class="screenshot-caption">Fig. 2: Heritage Sites Directory with Live Search and Filter</div>
+  </div>
+
+  <div class="screenshot-figure">
+    <img src="fig3_categories.png" alt="Fig. 3: Cultural, Natural and Mixed Heritage Categories Page">
+    <div class="screenshot-caption">Fig. 3: Cultural, Natural and Mixed Heritage Categories Page</div>
+  </div>
+
+  <div class="screenshot-figure">
+    <img src="fig4_history.png" alt="Fig. 4: Historical Significance & Chronological Timeline Page">
+    <div class="screenshot-caption">Fig. 4: Historical Significance & Chronological Timeline Page</div>
+  </div>
+
+  <div class="screenshot-figure">
+    <img src="fig5_gallery.png" alt="Fig. 5: Photographic Gallery Page with Flexbox Layout">
+    <div class="screenshot-caption">Fig. 5: Photographic Gallery Page with Flexbox Layout</div>
+  </div>
+
+  <div class="screenshot-figure">
+    <img src="fig6_contact.png" alt="Fig. 6: Contact Feedback Form & Live XML DOM Parser Section">
+    <div class="screenshot-caption">Fig. 6: Contact Feedback Form & Live XML DOM Parser Section</div>
+  </div>
+
+  <!-- ==================== THANK YOU PAGE ==================== -->
+  <div class="page-break"></div>
+  <div class="thank-you-page">
+    <h1>THANK YOU</h1>
+    <p>World Heritage Sites Explorer • Web Technology Lab Project</p>
+  </div>
+
+</body>
+</html>
